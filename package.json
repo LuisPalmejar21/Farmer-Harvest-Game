@@ -1,0 +1,14 @@
+
+
+        {
+      "name": "my-project",
+      "version": "1.0.0",
+      "type": "module",
+      "main": "index.mjs",
+      "scripts": {
+        "open-html": "open-cli ./index.html"
+      },
+      "devDependencies": {
+        "open-cli": "^6.0.1"
+      }
+    }
